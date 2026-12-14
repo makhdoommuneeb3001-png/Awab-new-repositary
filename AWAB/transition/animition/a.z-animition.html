@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 20px;
+            background-color: yellow;
+        }
+
+        .main {
+            display: flex;
+        }
+
+        .box {
+            height: 30px;
+            width: 30px;
+            background-color: red;
+            border: 2px solid black;
+            border-radius: 50%;
+            animation: circle-move 10s infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes circle-move {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(1200px, 0);
+            }
+
+            50% {
+                transform: translate(1200px, 820px);
+            }
+
+            50% {
+                transform: translate(1200px, 820px);
+            }
+
+            75% {
+                transform: translate(0, 820px);
+            }
+
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+
+        .box1 {
+            height: 30px;
+            width: 30px;
+            background-color: palevioletred;
+            border: 2px solid black;
+            border-radius: 50%;
+            animation: circle-move1 9s infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes circle-move1 {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(0, 820px);
+            }
+
+            50% {
+                transform: translate(1165px, 820px);
+            }
+
+            75% {
+                transform: translate(1165px, 0);
+            }
+
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+
+        .box2 {
+            height: 30px;
+            width: 30px;
+            background-color: rgb(195, 255, 0);
+            border: 2px solid black;
+            border-radius: 50%;
+            animation: circle-move2 8s infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes circle-move2 {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(1100px, 0);
+            }
+
+            50% {
+                transform: translate(1100px, 820px);
+            }
+
+            50% {
+                transform: translate(1100px, 820px);
+            }
+
+            75% {
+                transform: translate(0, 820px);
+            }
+
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+
+        .box3 {
+            height: 30px;
+            width: 30px;
+            background-color: rgb(15, 175, 255);
+            border: 2px solid black;
+            border-radius: 50%;
+            animation: circle-move3 7s infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes circle-move3 {
+            0% {
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(0, 820px);
+            }
+
+            50% {
+                transform: translate(1065px, 820px);
+            }
+
+            75% {
+                transform: translate(1065px, 0);
+            }
+
+            100% {
+                transform: translate(0, 0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="box">
+            <p>1</p>
+        </div>
+        <div class="box1">
+            <p>2</p>
+        </div>
+        <div class="box2">
+            <p>3</p>
+        </div>
+        <div class="box3">
+            <p>4</p>
+        </div>
+    </div>
+</body>
+
+</html>
